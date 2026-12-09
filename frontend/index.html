@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameFlix</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">GAMEFLIX</div>
+
+    <nav>
+        <button id="homeBtn">Home</button>
+        <button id="browseBtn">Browse Games</button>
+        <button id="profileBtn">My Account</button>
+        <button id="loginBtn">Sign In</button>
+        <button id="logoutBtn" hidden>Sign Out</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Home Page -->
+
+    <section id="homeSection" class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">THE FUTURE OF GAMING</p>
+            <h1>Your Games.<br>Your World.</h1>
+
+            <p>
+                Discover new games, explore your favorite
+                titles, and experience gaming without limits.
+            </p>
+
+            <div class="hero-buttons">
+                <button id="exploreBtn" class="primary">
+                    Explore Games
+                </button>
+
+                <button id="joinBtn" class="secondary">
+                    Join GameFlix
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login -->
+
+    <section id="loginSection" class="auth-section" hidden>
+
+        <form id="loginForm" class="auth-card">
+
+            <h2>Welcome Back</h2>
+            <p>Sign in to your GameFlix account.</p>
+
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email"
+                   placeholder="Enter your email" required>
+
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password"
+                   placeholder="Enter your password" required>
+
+            <button type="submit" class="primary">
+                Sign In
+            </button>
+
+            <button type="button" id="showRegisterBtn"
+                    class="text-button">
+                New to GameFlix? Create an account
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Registration -->
+
+    <section id="registerSection" class="auth-section" hidden>
+
+        <form id="registerForm" class="auth-card">
+
+            <h2>Join GameFlix</h2>
+            <p>Create your account to get started.</p>
+
+            <label for="registerUsername">Username</label>
+            <input id="registerUsername" type="text"
+                   placeholder="Choose a username" required>
+
+            <label for="registerEmail">Email</label>
+            <input id="registerEmail" type="email"
+                   placeholder="Enter your email" required>
+
+            <label for="registerPassword">Password</label>
+            <input id="registerPassword" type="password"
+                   placeholder="Minimum 8 characters"
+                   minlength="8" required>
+
+            <button type="submit" class="primary">
+                Create Account
+            </button>
+
+            <button type="button" id="showLoginBtn"
+                    class="text-button">
+                Already have an account? Sign in
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Game Catalog -->
+
+    <section id="gamesSection" class="content-section" hidden>
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">DISCOVER YOUR NEXT GAME</p>
+                <h2>Game Library</h2>
+            </div>
+
+            <button id="addGameBtn" class="primary">
+                + Add Game
+            </button>
+        </div>
+
+        <input id="gameSearch" class="search-input"
+               type="search" placeholder="Search games...">
+
+        <div id="gameGrid" class="game-grid"></div>
+
+    </section>
+    <section id="gameDetailsSection" class="content-section" hidden>
+
+        <button id="backToGamesBtn" class="secondary">
+            ← Back to Library
+        </button>
+
+        <div class="game-details">
+
+            <img id="detailsImage" alt="Game artwork">
+
+            <div class="details-info">
+
+                <p id="detailsGenre" class="eyebrow"></p>
+
+                <h1 id="detailsTitle"></h1>
+
+                <p id="detailsDescription"></p>
+
+                <button id="playGameBtn" class="primary">
+                    ▶ View on Steam
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Add Game -->
+
+    <section id="addGameSection" class="auth-section" hidden>
+
+        <form id="addGameForm" class="auth-card">
+
+            <h2>Add a Game</h2>
+
+            <label for="gameTitle">Game Title</label>
+            <input id="gameTitle" type="text" required>
+
+            <label for="gameGenre">Genre</label>
+            <input id="gameGenre" type="text" required>
+
+            <label for="gameDescription">Description</label>
+            <textarea id="gameDescription"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="primary">
+                Add to Library
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- User Profile -->
+
+    <section id="profileSection" class="content-section" hidden>
+
+        <div class="profile-card">
+
+            <p class="eyebrow">YOUR GAMEFLIX ACCOUNT</p>
+            <h2>My Profile</h2>
+
+            <div class="avatar" id="profileAvatar">G</div>
+
+            <p>Username</p>
+            <h3 id="profileUsername"></h3>
+
+            <p>Email</p>
+            <h3 id="profileEmail"></h3>
+
+            <p>Account ID</p>
+            <h3 id="profileId"></h3>
+
+        </div>
+
+    </section>
+
+    <!-- Application Messages -->
+
+    <div id="message" class="message" role="status" hidden></div>
+
+</main>
+
+<footer>
+    <span class="logo">GAMEFLIX</span>
+    <p>GameFlix</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,432 @@
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:root {
+    --red: #e50914;
+    --background: #0b0c10;
+    --card: #191b22;
+    --muted: #a6a6ae;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 5%;
+    background: #101115;
+    border-bottom: 1px solid #272830;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: var(--red);
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+nav button {
+    background: transparent;
+    color: #ddd;
+    border: none;
+    padding: 10px 14px;
+    font-size: 14px;
+}
+
+nav button:hover {
+    color: var(--red);
+}
+
+#loginBtn {
+    background: var(--red);
+    border-radius: 5px;
+    color: white;
+}
+
+main {
+    min-height: 80vh;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+            linear-gradient(90deg, #08090d 5%, transparent),
+            radial-gradient(ellipse at 80% 40%,
+            #641823, #191923 45%, #08090d 80%);
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.eyebrow {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: clamp(48px, 7vw, 96px);
+    line-height: 1;
+    margin: 20px 0;
+    letter-spacing: -3px;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 12px 0 24px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #bbb;
+    max-width: 550px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.primary,
+.secondary {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.primary {
+    background: var(--red);
+}
+
+.primary:hover {
+    background: #b90710;
+    transform: translateY(-2px);
+}
+
+.secondary {
+    background: #343640;
+}
+
+.secondary:hover {
+    background: #454852;
+}
+
+.auth-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    background: radial-gradient(
+            ellipse at top, #28151c, #0b0c10 65%);
+}
+
+.auth-card,
+.profile-card {
+    width: 100%;
+    max-width: 460px;
+    background: var(--card);
+    border: 1px solid #30323c;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 20px 60px #0005;
+}
+
+.auth-card p,
+.profile-card p {
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    margin: 20px 0 8px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+input,
+textarea {
+    width: 100%;
+    background: #101115;
+    border: 1px solid #383a45;
+    color: white;
+    padding: 14px;
+    border-radius: 5px;
+    font: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--red);
+}
+
+.auth-card .primary {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.text-button {
+    width: 100%;
+    color: #aaa;
+    background: none;
+    border: none;
+    margin-top: 20px;
+}
+
+.text-button:hover {
+    color: white;
+}
+
+.content-section {
+    padding: 50px 6%;
+    min-height: 80vh;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.search-input {
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.game-card {
+    background: var(--card);
+    border: 1px solid #2b2d35;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.25s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--red);
+}
+
+.game-cover {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+            135deg, #861925, #171c30);
+    font-size: 64px;
+    font-weight: bold;
+    color: #ffffff80;
+}
+
+.game-info {
+    padding: 20px;
+}
+
+.game-info h3 {
+    margin-top: 0;
+}
+
+.game-info p {
+    color: var(--muted);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.genre {
+    color: #ff555f;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.profile-card {
+    margin: auto;
+}
+
+.avatar {
+    background: var(--red);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.profile-card h3 {
+    border-bottom: 1px solid #343640;
+    padding-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.message {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    max-width: min(420px, 90vw);
+    padding: 18px 25px;
+    background: #166534;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px #0008;
+    z-index: 100;
+}
+
+.message.error {
+    background: #991b1b;
+}
+
+footer {
+    padding: 30px 6%;
+    border-top: 1px solid #272830;
+    color: #777;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .logo {
+    font-size: 20px;
+}
+
+@media (max-width: 700px) {
+    .navbar, footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .auth-card {
+        padding: 25px;
+    }
+}
+.game-cover {
+    height: auto;
+    aspect-ratio: 2 / 3;
+    overflow: hidden;
+    font-size: 24px;
+    text-align: center;
+}
+
+.game-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.game-card:hover .game-cover img {
+    transform: scale(1.06);
+}
+
+.game-grid {
+    grid-template-columns:
+        repeat(auto-fill, minmax(190px, 1fr));
+    gap: 22px;
+}
+
+.hero {
+    min-height: 85vh;
+
+    background:
+            linear-gradient(
+                    90deg,
+                    rgba(8, 9, 13, 0.98),
+                    rgba(8, 9, 13, 0.65) 35%,
+                    rgba(8, 9, 13, 0.10) 100%
+            ),
+            linear-gradient(
+                    0deg,
+                    #0b0c10,
+                    transparent 30%
+            ),
+            url("https://cdn.cloudflare.steamstatic.com/steam/apps/1240440/library_hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.game-card {
+    cursor: pointer;
+}
+
+.game-details {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+#detailsImage {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px #0008;
+}
+
+.details-info {
+    flex: 1;
+    min-width: 260px;
+}
+
+.details-info h1 {
+    font-size: clamp(36px, 5vw, 65px);
+}
+
+#detailsDescription {
+    color: #bbb;
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
